@@ -303,6 +303,8 @@ window.BEDROCK = {
         video: { youtubeId: "OiajptPiX1I", vertical: true, caption: "Skin & Shade" },
         merch: { url: "https://veaux-music.myshopify.com/", title: "VEAUX merch", subtitle: "Tees, hats, crewnecks & vinyl" },
         signup: { title: "Get on the VEAUX list", text: "New music, shows near you, and first dibs on tickets." },
+        /* Laylo pop-up. Fires on every visit, matching the embed snippet. */
+        laylo: { dropId: "3c5eb193-1c1b-482c-a07a-de8d853574f5", minimal: false, customCTA: "", submitButtonText: "", color: "D58954", theme: "light", background: "", fullWidth: false, secondsToWait: 5 },
         contacts: [
           { role: "Management", name: "Ryan Carey · Bedrock", email: "ryan@bedrockent.com" },
           { role: "Booking", name: "Troy Lawton · Forge Ahead Touring", email: "troy@forgeaheadtouring.com" }

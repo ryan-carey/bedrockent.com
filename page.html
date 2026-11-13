@@ -467,6 +467,37 @@
       btn.disabled = false; btn.textContent = "Try again";
     }
   });
+
+  /* ---------- Laylo pop-up ----------
+     page.html is shared by every artist, so this is driven by the `laylo`
+     block in data.js and only runs for artists that have one. Options are
+     passed straight through. */
+  const L = P.laylo;
+  if (L && L.dropId) {
+    const sdk = document.createElement("script");
+    sdk.id = "laylo-sdk";                // the SDK looks itself up by this id
+    sdk.src = "https://embed.laylo.com/laylo-sdk.js";
+    sdk.async = true;
+    sdk.onload = function () {
+      /* The SDK declares `const laylo` at the top level of a classic script,
+         which is script-scoped - it is NOT window.laylo. Reference it bare. */
+      try {
+        laylo.openPopup({
+          id: L.dropId,
+          minimal: L.minimal === true,
+          customCTA: L.customCTA || "",
+          submitButtonText: L.submitButtonText || "",
+          color: L.color || "",
+          theme: L.theme || "",
+          background: L.background || "",
+          fullWidth: L.fullWidth === true,
+          secondsToWait: L.secondsToWait == null ? 5 : L.secondsToWait
+        });
+      } catch (e) { console.warn("Laylo pop-up failed:", e); }
+    };
+    sdk.onerror = function () { console.warn("Laylo SDK failed to load"); };
+    document.body.appendChild(sdk);
+  }
 })();
 </script>
 </body>
