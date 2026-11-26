@@ -181,14 +181,13 @@ window.BEDROCK = {
         stats: [
           { value: "500K", label: "Instagram followers" },
           { value: "353K", label: "Spotify monthly listeners" },
-          { value: "18M", label: "Instagram reel views, Jan–Sep 2026" },
-          { value: "5,289", label: "Tickets, first headline tour" }
+          { value: "18M", label: "Instagram reel views, Jan–Sep 2026" }
         ],
         shortBio: "Kyndal Inskeep is a barefoot pop singer-songwriter based in Nashville. A Top 9 finalist on American Idol Season 24 and a Team Gwen standout on The Voice, she spent summer 2026 on The Barefoot Tour — her first headline run — and released the EP If You’re Gonna Love Me, led by the fan favorite “Growing Pains.”",
         bio: [
           "Kyndal Inskeep writes the kind of pop songs people sing back to her — loudly, word for word, often with tears in their eyes. Raised in Fishers, Indiana and now based in Nashville, she makes what she calls barefoot pop — heart-on-sleeve songs with a faith-shaped center, honest about growing up, about family, and about the in-between seasons nobody posts about.",
           "Television introduced her. In 2019 she turned chairs with her blind audition on The Voice, joined Team Gwen, and won both her Battle and Knockout rounds. In 2026 she returned to the national stage on American Idol Season 24, earning a Platinum Ticket and a run into the Top 9. Along the way she debuted “Woman Of Me,” an original written for her mom, and a reel of her mother singing during the show’s Ohana Round reached more than eight million viewers on Instagram alone.",
-          "What came next is the part that matters. In June she opened for Lauren Daigle. Then, from July 24 to August 23, she headlined The Barefoot Tour: 20 cities, 5,289 tickets, and seven rooms at 90% capacity or better — from Minneapolis and Chicago to New York, Philadelphia, Denver, Seattle and Nashville. The footage from those nights did something the TV clips couldn’t: it turned viewers into fans. Her Instagram, now past 500,000 followers, went from adding roughly 200 followers a day to nearly 1,900 a day after the tour’s first big reel — and held there.",
+          "What came next is the part that matters. In June she opened for Lauren Daigle. Then, from July 24 to August 23, she headlined The Barefoot Tour: 20 cities, packed rooms across the country — from Minneapolis and Chicago to New York, Philadelphia, Denver, Seattle and Nashville. The footage from those nights did something the TV clips couldn’t: it turned viewers into fans. Her Instagram, now past 500,000 followers, went from adding roughly 200 followers a day to nearly 1,900 a day after the tour’s first big reel — and held there.",
           "The soundtrack to that summer is If You’re Gonna Love Me, a four-song EP released September 9, 2026. Its centerpiece, “Growing Pains,” was the song crowds were already singing before it was out — the one where a little girl in the front row sang every line back. With 350,000+ monthly listeners on Spotify and a fanbase that shows up, Kyndal is writing toward a debut full-length and the next tour."
         ],
         quotes: [
@@ -200,7 +199,7 @@ window.BEDROCK = {
           { when: "Mar 2026", what: "Ohana Round reel with her mom: 8.1M Instagram views, 35K new followers from one post" },
           { when: "May 2026", what: "Single “In It Now”" },
           { when: "Jun 2026", what: "Opened for Lauren Daigle" },
-          { when: "Jul–Aug 2026", what: "The Barefoot Tour — first headline tour: 20 dates, 5,289 tickets, 77% of capacity, seven rooms at 90%+" },
+          { when: "Jul–Aug 2026", what: "The Barefoot Tour — first headline tour: 20 cities, packed rooms across the country" },
           { when: "Sep 2026", what: "EP If You’re Gonna Love Me, featuring “Growing Pains”" }
         ],
         music: {
@@ -211,6 +210,9 @@ window.BEDROCK = {
           focus: "Growing Pains",
           spotifyEmbed: "https://open.spotify.com/embed/album/2o9thAWLcPailj7dJZ4MoO?theme=0",
           listen: "https://open.spotify.com/album/2o9thAWLcPailj7dJZ4MoO",
+          /* Services in the hero "Listen" dropdown, in order. Spotify uses `listen` above;
+             the rest use the matching entry in this artist's `links`. */
+          listenOn: ["spotify", "appleMusic", "youtubeMusic", "amazonMusic", "soundcloud"],
           also: [
             { title: "In It Now", meta: "Single · 2026", url: "https://open.spotify.com/album/2STolP2nhBhzVW0Pzx7FRe" },
             { title: "Piece of My Heart (from American Idol)", meta: "Single · 2026", url: "https://open.spotify.com/album/0SxSm16ZF5xZq07VF95PkJ" },
@@ -228,9 +230,8 @@ window.BEDROCK = {
           { src: "/img/press/kyndal-meadow-sm.jpg", full: "/img/press/kyndal-meadow.jpg", caption: "Meadow · landscape", position: "50% 50%" }
         ],
         assets: [
-          { label: "EP artwork · If You’re Gonna Love Me", note: "2000 × 2000 JPG", url: "/img/press/kyndal-if-youre-gonna-love-me-cover.jpg" },
           { label: "KYNDAL logo, white", note: "Transparent PNG · 2970 × 1343", url: "/img/press/kyndal-logo-white.png" },
-          { label: "KYNDAL logomark, white on black", note: "JPG · 5000 × 5000", url: "/img/press/kyndal-logomark.jpg" }
+          { label: "KYNDAL logo, black", note: "JPG · 5000 × 5000", url: "/img/press/kyndal-logo-black.jpg" }
         ],
         facts: [
           { k: "Name", v: "Kyndal Inskeep (performs as Kyndal)" },
