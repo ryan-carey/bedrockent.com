@@ -3,7 +3,11 @@
 /golden-cats        /page.html     200
 /kyndal             /page.html     200
 /veaux              /page.html     200
-/walker-burroughs   /page.html     200
+
+# Removed from roster — these must sit above the /preview and /press wildcards.
+/walker-burroughs          /   301
+/preview/walker-burroughs  /   301
+/press/walker-burroughs    /   301
 
 # The old preview paths still resolve, so links shared while these were in preview keep working.
 /preview/*          /page.html     200
